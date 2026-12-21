@@ -44,7 +44,20 @@
  .s-bar__brand{font-size:.95rem}
  }
  </style>
-</head>
+<style>
+.visit-options { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(18px,3vw,38px); }
+.visit-options article { padding-top: 17px; border-top: 1px solid var(--hair); }
+.visit-options h3 { font-size: clamp(1.2rem,2.5vw,1.65rem); }
+.visit-options p, .visit-steps span { color: var(--c-ink-soft); line-height: 1.55; }
+.visit-links { display: flex; flex-wrap: wrap; align-items: center; gap: 15px 25px; margin-top: 22px; }
+.visit-links a:not(.s-btn) { color: var(--c-accent-deep); text-underline-offset: .2em; }
+.visit-gallery.s-photos { margin: 0; padding: 0; width: 100%; }
+.visit-steps { padding-inline-start: 1.55rem; margin: 0; max-width: 64ch; }
+.visit-steps li { padding: .75rem 0 .75rem .4rem; border-bottom: 1px solid var(--hair); }
+.visit-steps li::marker { font-weight: 700; color: var(--c-accent-deep); }
+.visit-steps strong, .visit-steps span { display: block; }
+@media (max-width: 680px) { .visit-options { grid-template-columns: 1fr; } }
+</style><style>#nail-extras[hidden]{display:none}.s-widget .s-chip--row b,.s-widget .s-check b{text-align:right}.s-widget .s-chip--row small,.s-widget .s-check small{display:block;font-size:.7rem;font-weight:500}.s-widget .s-note a{text-decoration:underline}</style></head>
 <body class="s-prod" id="top" data-tg="" data-max="">
 <header class="s-bar" data-s-bar>
   <a class="s-bar__brand" href="#top"><i aria-hidden="true"></i>Sn</a>
@@ -63,28 +76,18 @@
       <p class="s-rating"><b>4,7</b> на Яндекс.Картах · 17 отзывов</p>
       <figure class="s-hero__photo"><img class="" src="assets/photo-3-0.webp" alt="Маникюр с красным покрытием" loading="lazy" decoding="async"></figure>
     </div>
-    <div class="s-hero__widget" id="widget"><div class="s-widget"><h2 class="s-widget__title">Запись в студию</h2><p>Позвоните в студию, чтобы уточнить услугу и время.</p><div class="s-send"><a class="s-btn s-btn--wide" href="tel:+79879052782">Позвонить для записи</a></div></div></div>
+    <div class="s-hero__widget" id="widget"><form class="s-widget" data-s-calc data-base="0" data-per="{}" data-message="{выбор} · {итого}" onsubmit="return false"><h2 class="s-widget__title">Рассчитайте стоимость визита</h2><fieldset><legend>Услуга</legend><div class="s-chips s-chips--col"><label class="s-chip s-chip--row"><input type="radio" name="service" value="0" checked data-label="Маникюр с покрытием «Всё включено»" data-price="1800" data-extras="yes" data-example="no"><span>Маникюр с покрытием «Всё включено»</span><b>1 800 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="service" value="1" data-label="Комбинированный маникюр" data-price="1000" data-extras="yes" data-example="no"><span>Комбинированный маникюр</span><b>1 000 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="service" value="2" data-label="Педикюр без покрытия" data-price="1100" data-extras="no" data-example="no"><span>Педикюр без покрытия</span><b>1 100 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="service" value="3" data-label="Педикюр с гель-лаком" data-price="1900" data-extras="no" data-example="no"><span>Педикюр с гель-лаком</span><b>1 900 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="service" value="4" data-label="Педикюр с гель-лаком и обработкой стоп" data-price="2100" data-extras="no" data-example="no"><span>Педикюр с гель-лаком и обработкой стоп</span><b>2 100 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="service" value="5" data-label="Наращивание ногтей" data-price="2200" data-extras="yes" data-example="no"><span>Наращивание ногтей</span><b>2 200 ₽</b></label></div></fieldset><fieldset id="nail-extras"><legend>Дополнения к маникюру</legend><label class="s-check"><input type="checkbox" name="extra0" data-label="Дизайн" data-price="200"><span>Дизайн</span><b>+200 ₽</b></label></fieldset><p class="s-total"><span id="nail-total-label">Ориентир по прайсу</span><b data-s-total>–</b></p><p class="s-note">Цены сверены с карточкой студии. Стоимость дизайна выбранной сложности уточните по телефону. <a href="https://yandex.com/maps/org/sn/112177166672/prices/" target="_blank" rel="noopener">Прайс на Яндекс Картах</a>.</p><div class="s-send"><a class="s-btn s-btn--wide" href="tel:+79879052782">Позвонить и записаться</a></div></form></div>
     <figure class="s-hero__bg" aria-hidden="true"><img class="" src="assets/photo-3-0.webp" alt="Маникюр с красным покрытием" decoding="async" fetchpriority="high"></figure>
   </section>
 
   
 
-  <section class="s-section s-reveal" id="prices">
-    <header class="s-section__head"><h2>Услуги</h2></header>
-    <div class="s-board"><div class="s-board__group">
-      
-      <ul class="s-board__list">
-        <li class="s-board__row"><span class="s-board__name">Маникюр с гелем или гель-лаком</span></li>
-        <li class="s-board__row"><span class="s-board__name">Педикюр</span></li>
-        <li class="s-board__row"><span class="s-board__name">Дизайн ногтей</span></li>
-      </ul>
-    </div></div>
-    
-  </section>
+  <section class="s-section s-reveal" id="choose" aria-labelledby="choose-title"><header class="s-section__head"><h2 id="choose-title">Какую услугу выбрать</h2></header><div class="visit-options"><article><h3>Маникюр</h3><p>Для ухода без цвета подойдёт комбинированный маникюр. Если хотите цвет, посмотрите вариант с покрытием.</p></article><article><h3>Педикюр</h3><p>Выберите педикюр с покрытием или без него. Обработка стоп указана в отдельной комплектации.</p></article><article><h3>Наращивание и дизайн</h3><p>Если хотите изменить длину или добавить дизайн, обсудите форму и покажите мастеру фото.</p></article></div><div class="visit-links"><a href="#prices">Посмотреть цены</a><a href="#widget">Рассчитать визит</a></div></section>
+<section class="s-section s-reveal" id="prices"><header class="s-section__head"><h2>Услуги и цены</h2></header><div class="s-board"><ul class="s-board__list"><li class="s-board__row"><span class="s-board__name">Маникюр с покрытием «Всё включено»</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 800 ₽</span></li><li class="s-board__row"><span class="s-board__name">Комбинированный маникюр</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 000 ₽</span></li><li class="s-board__row"><span class="s-board__name">Педикюр без покрытия</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 100 ₽</span></li><li class="s-board__row"><span class="s-board__name">Педикюр с гель-лаком</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 900 ₽</span></li><li class="s-board__row"><span class="s-board__name">Педикюр с гель-лаком и обработкой стоп</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 100 ₽</span></li><li class="s-board__row"><span class="s-board__name">Наращивание ногтей</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 200 ₽</span></li></ul></div><p class="s-note">Цены сверены с карточкой студии. Стоимость дизайна выбранной сложности уточните по телефону.</p></section>
 
   
 
-  <section class="s-photos s-reveal" aria-label="Фото"><figure><img class="" src="assets/photo-3-2.webp" alt="Маникюр с нюдовым покрытием" loading="lazy" decoding="async"><figcaption>Маникюр с нюдовым покрытием</figcaption></figure><figure><img class="" src="assets/photo-3-1.webp" alt="Вход в здание студии" loading="lazy" decoding="async"><figcaption>Вход в здание студии</figcaption></figure></section>
+  <section class="s-section s-reveal" id="portfolio" aria-labelledby="portfolio-title"><header class="s-section__head"><h2 id="portfolio-title">Работы и студия</h2></header><div class="s-photos visit-gallery"><figure><img class="" src="assets/photo-3-2.webp" alt="Маникюр с нюдовым покрытием" loading="lazy" decoding="async"><figcaption>Маникюр с нюдовым покрытием</figcaption></figure><figure><img class="" src="assets/photo-3-1.webp" alt="Вход в здание студии" loading="lazy" decoding="async"><figcaption>Вход в здание студии</figcaption></figure></div></section>
 
   
 
@@ -100,7 +103,9 @@
 
   
 
-  <section class="s-section s-final s-reveal" id="contacts">
+  <section class="s-section s-reveal" id="booking-guide" aria-labelledby="booking-title"><header class="s-section__head"><h2 id="booking-title">Как записаться</h2></header><ol class="visit-steps"><li><strong>Выберите услугу</strong><span>Сравните варианты в прайсе и посмотрите ориентир в калькуляторе.</span></li><li><strong>Позвоните в студию</strong><span>Назовите услугу и согласуйте время визита.</span></li><li><strong>Проверьте адрес</strong><span>Московская ул., 6, лит. ГГ, 2-й этаж, кабинет 204.</span></li></ol><div class="visit-links"><a class="s-btn" href="tel:+79879052782">Позвонить и записаться</a><a href="#contacts">Как добраться</a></div></section>
+<section class="s-section s-reveal" id="faq" aria-labelledby="faq-title"><header class="s-section__head"><h2 id="faq-title">Вопросы перед визитом</h2></header><div class="s-faq"><details><summary>Как узнать итоговую стоимость?</summary><p>Цены сверены с карточкой студии. Стоимость дизайна выбранной сложности уточните по телефону.</p></details><details><summary>Можно ли заранее обсудить дизайн?</summary><p>Подготовьте фото понравившегося дизайна. По нему проще обсудить с мастером форму, цвет и стоимость.</p></details><details><summary>Нужно ли сообщить о старом покрытии?</summary><p>Да, сообщите при записи, что нужно снять покрытие, чтобы мастер мог учесть это при планировании визита.</p></details></div></section>
+<section class="s-section s-final s-reveal" id="contacts">
     <header class="s-section__head"><h2>Адрес и запись</h2></header>
     <div class="s-contacts">
       <dl>
@@ -108,8 +113,7 @@
         
         <div><dt>Телефон</dt><dd><a href="tel:+79879052782">+79879052782</a></dd></div>
       </dl>
-      <div class="s-contacts__actions">
-        <a class="s-btn" href="#widget">Записаться</a>
+      <div class="s-contacts__actions"><a class="s-btn" href="tel:+79879052782">Позвонить и записаться</a><a class="s-btn s-btn--ghost" href="https://yandex.com/maps/org/sn/112177166672/" target="_blank" rel="noopener">Открыть карту</a>
         
         
       </div>
@@ -118,6 +122,6 @@
 </main>
 <footer class="s-foot"><p>Sn · Самара</p><p>Демонстрационная версия сайта</p></footer>
 <nav class="s-dock" aria-label="Быстрая связь"><a class="s-btn" href="#widget">Записаться</a><a class="s-btn s-btn--ghost" href="tel:+79879052782">Позвонить</a></nav>
-<script src="style.js" defer></script>
+<script>const visitForm=document.querySelector("[data-s-calc]");const visitExtras=visitForm.querySelector("#nail-extras");function syncVisitOptions(){const service=visitForm.querySelector("[name=service]:checked");visitExtras.hidden=service.dataset.extras!=="yes";if(visitExtras.hidden){visitExtras.querySelectorAll("input").forEach(input=>{input.checked=false;input.disabled=true;});}else{visitExtras.querySelectorAll("input").forEach(input=>{input.disabled=false;});}document.querySelector("#nail-total-label").textContent=false?"Пример расчёта":"Ориентир по прайсу";}visitForm.addEventListener("input",syncVisitOptions,true);syncVisitOptions();</script><script src="style.js" defer></script>
 </body>
 </html>
